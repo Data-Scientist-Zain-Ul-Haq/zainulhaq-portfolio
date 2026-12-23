@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import { Github, Linkedin, Mail, Download, ArrowDown } from "lucide-react";
+import { Github, Linkedin, Download, ArrowDown } from "lucide-react";
 import { Button } from "./ui/button";
 import profileImg from "@/assets/profile.jpg";
 import heroBg from "@/assets/hero-bg.jpg";
@@ -154,9 +154,8 @@ export function Hero() {
               transition={{ delay: 1 }}
             >
               {[
-                { href: "https://linkedin.com", icon: Linkedin },
-                { href: "https://github.com/Code-with-zaini", icon: Github },
-                { href: "mailto:zain@example.com", icon: Mail }
+                { href: "https://www.linkedin.com/in/zain-ul-haq-d272006", icon: Linkedin },
+                { href: "https://github.com/Data-Scientist-Zain-Ul-Haq", icon: Github }
               ].map((social, index) => (
                 <motion.a
                   key={index}

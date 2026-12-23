@@ -56,7 +56,7 @@ export function ChatbotWidget() {
       education: "Perfect! I'll show you Zain's educational background. 🎓",
       skills: "Excellent choice! Here are Zain's technical skills. 💻",
       'download-cv': "📥 You can download Zain's CV by scrolling down to the Contact section and clicking the 'Download Resume' button!",
-      contact: "Here's how you can reach Zain:\n\n📧 Email: zain@example.com\n💼 LinkedIn: linkedin.com/in/zain-ul-haq\n🐙 GitHub: github.com/Code-with-zaini\n\nOr scroll down to fill out the contact form!",
+      contact: "Here's how you can reach Zain:\n\n💼 LinkedIn: linkedin.com/in/zain-ul-haq-d272006\n🐙 GitHub: github.com/Data-Scientist-Zain-Ul-Haq\n\nOr scroll down to fill out the contact form!",
     };
 
     setMessages((prev) => [

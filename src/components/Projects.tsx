@@ -8,7 +8,7 @@ const projects = [
     description: "A comprehensive banking application built with C++ featuring account management, transaction processing, and file handling capabilities.",
     tech: ["C++", "OOP", "File Handling", "Data Structures"],
     features: ["Account Management", "Transaction History", "Balance Tracking", "Secure Authentication"],
-    repoUrl: "https://github.com/Code-with-zaini/Bank-Management-Project",
+    repoUrl: "https://github.com/Data-Scientist-Zain-Ul-Haq/bank-management-cpp",
     demoUrl: "",
   },
   {
@@ -16,7 +16,7 @@ const projects = [
     description: "Implementation of Dijkstra's algorithm for finding the shortest path in weighted graphs, optimizing delivery routes and navigation systems.",
     tech: ["C++", "Graph Theory", "Dijkstra's Algorithm", "Data Structures"],
     features: ["Shortest Path Finding", "Graph Visualization", "Performance Optimization", "Real-world Applications"],
-    repoUrl: "https://github.com/Code-with-zaini/User-Driven-Route-Finder-and-Optimizer",
+    repoUrl: "https://github.com/Data-Scientist-Zain-Ul-Haq/route-finder-cpp",
     demoUrl: "",
   },
   {
@@ -24,7 +24,7 @@ const projects = [
     description: "Full-stack web application for online banking with user authentication, account management, and transaction processing.",
     tech: ["PHP", "MySQL", "JavaScript", "HTML/CSS"],
     features: ["User Authentication", "Transaction Management", "Account Dashboard", "Security Features"],
-    repoUrl: "https://github.com/Code-with-zaini/Banking-System-PHP-SemesterProject",
+    repoUrl: "https://github.com/Data-Scientist-Zain-Ul-Haq/banking-system-php-mysql",
     demoUrl: "",
   },
   {
@@ -32,7 +32,7 @@ const projects = [
     description: "Comprehensive data analysis and machine learning project using real-world datasets to predict trends and extract insights.",
     tech: ["Python", "Pandas", "Scikit-learn", "Matplotlib"],
     features: ["Data Preprocessing", "Feature Engineering", "ML Models", "Visualization"],
-    repoUrl: "https://github.com/Code-with-zaini/Exploratory-Data-analysis-with-Pyhton",
+    repoUrl: "https://github.com/Data-Scientist-Zain-Ul-Haq/car-laptop-price-eda",
     demoUrl: "",
   },
   {
@@ -40,7 +40,7 @@ const projects = [
     description: "Advanced data cleaning and transformation pipeline handling messy datasets and preparing them for analysis.",
     tech: ["Python", "Pandas", "NumPy", "Data Cleaning"],
     features: ["Missing Data Handling", "Outlier Detection", "Data Transformation", "Automated Pipeline"],
-    repoUrl: "https://github.com/Code-with-zaini/Data-Wrangling-with-Python",
+    repoUrl: "https://github.com/Data-Scientist-Zain-Ul-Haq/car-laptop-data-wrangling",
     demoUrl: "",
   },
   {
@@ -48,7 +48,7 @@ const projects = [
     description: "Well-documented portfolio showcasing code quality, best practices, and comprehensive project documentation.",
     tech: ["Git", "Documentation", "Best Practices", "Open Source"],
     features: ["Clean Code", "Documentation", "Version Control", "Collaboration"],
-    repoUrl: "https://github.com/Code-with-zaini/zainulhaq-portfolio",
+    repoUrl: "https://github.com/Data-Scientist-Zain-Ul-Haq/zainulhaq-portfolio",
     demoUrl: "",
   },
 ];
@@ -165,7 +165,7 @@ export function Projects() {
           className="text-center"
         >
           <a
-            href="https://github.com/Code-with-zaini"
+            href="https://github.com/Data-Scientist-Zain-Ul-Haq"
             target="_blank"
             rel="noopener noreferrer"
           >

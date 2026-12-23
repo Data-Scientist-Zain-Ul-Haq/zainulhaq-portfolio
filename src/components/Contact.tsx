@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Linkedin, Github, Mail, Download, ExternalLink, Send } from "lucide-react";
+import { Linkedin, Github, Download, ExternalLink, Send } from "lucide-react";
 import { Button } from "./ui/button";
 import { Input } from "./ui/input";
 import { Textarea } from "./ui/textarea";
@@ -12,22 +12,15 @@ const contactCards = [
     icon: Linkedin,
     title: "LinkedIn",
     description: "Connect with me professionally",
-    link: "https://linkedin.com/in/zain-ul-haq",
+    link: "https://www.linkedin.com/in/zain-ul-haq-d272006",
     linkText: "View Profile",
   },
   {
     icon: Github,
     title: "GitHub",
     description: "Explore my open-source projects",
-    link: "https://github.com/Code-with-zaini",
+    link: "https://github.com/Data-Scientist-Zain-Ul-Haq",
     linkText: "Visit GitHub",
-  },
-  {
-    icon: Mail,
-    title: "Email",
-    description: "Let's collaborate or connect",
-    link: "mailto:zain@example.com",
-    linkText: "Send Email",
   },
 ];
 
@@ -98,7 +91,7 @@ export function Contact() {
                       stiffness: 100
                     }}
                     whileHover={{ scale: 1.03, x: 10, rotateY: 5 }}
-                    className="backdrop-blur-xl bg-card/80 p-6 rounded-2xl border border-border/50 shadow-lg hover:shadow-2xl hover:shadow-primary/20 hover:border-primary/40 transition-all group"
+                    className="backdrop-blur-xl bg-card/80 p-6 rounded-2xl border border-border/50 shadow-lg hover:shadow-2xl hover:shadow-primary/20 hover:border-primary/40 transition-all group flex flex-col justify-center"
                   >
                     <div className="flex items-center gap-4">
                       <div className="inline-flex p-3 rounded-xl bg-gradient-primary/10 text-primary group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">
