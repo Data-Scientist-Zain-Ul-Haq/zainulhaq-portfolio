@@ -28,14 +28,14 @@ const Index = () => {
         <meta property="og:title" content="Zain Ul Haq – Data Science Student & Developer" />
         <meta property="og:description" content="Explore the portfolio of Zain Ul Haq featuring data science projects, skills, and achievements." />
         <meta property="og:type" content="website" />
-        <meta property="og:image" content="/preview.png" />
-        <meta property="og:url" content="https://yoursite.lovable.app" />
+        <meta property="og:image" content="https://zainulhaq-portfolio.vercel.app/preview.png" />
+        <meta property="og:url" content="https://zainulhaq-portfolio.vercel.app" />
         
         {/* Twitter Card */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Zain Ul Haq – Data Science Student & Developer" />
         <meta name="twitter:description" content="Portfolio of Zain Ul Haq showcasing data science expertise and projects." />
-        <meta name="twitter:image" content="/preview.png" />
+        <meta name="twitter:image" content="https://zainulhaq-portfolio.vercel.app/preview.png" />
         
         {/* JSON-LD Schema */}
         <script type="application/ld+json">
@@ -48,10 +48,10 @@ const Index = () => {
               "@type": "EducationalOrganization",
               "name": "IST"
             },
-            "url": "https://yoursite.lovable.app",
+            "url": "https://zainulhaq-portfolio.vercel.app",
             "sameAs": [
-              "https://linkedin.com/in/zain-ul-haq",
-              "https://github.com/Code-with-zaini"
+              "https://www.linkedin.com/in/zain-ul-haq-d272006",
+              "https://github.com/Data-Scientist-Zain-Ul-Haq"
             ],
             "knowsAbout": ["Data Science", "Machine Learning", "Python", "C++", "SQL", "Artificial Intelligence"],
             "description": "Data Science student specializing in Machine Learning, AI, and software development."
